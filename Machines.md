@@ -5,9 +5,26 @@ Machine blocks have sides that function as either energy outputs, inputs, or pas
 ## Fluid Resources
 Currently, there are three fluid resources relating to the machines. They are water, oxygen, and hydrogen. Each fluid resource has a unique pipe block that uses a block entity to transfer mass units of fluid.\
 Water is collected by submerging and powering a pump block in a sufficiently large body of water (usually the ocean) or by putting ice into an extractor connected to water pipes. Water is stored in simple tanks that look like a glass column that will transfer water down to connected tanks and pipes.\
-Oxygen and hydrogen can both be produced by connecting an electrolyzer to a supply of water and oxygen and hydrogen tanks. These tanks are multiblock structures consisting of a closed space with metal block walls, a fluid tank controller block, and at least one fluid valve. The controller block will need to be right clicked after construction to initialize the fluid tank. Valves can cycle mode between input, output, and closed by right clicking them with a wrench.
+Oxygen and hydrogen can both be produced by connecting an electrolyzer to a supply of water and oxygen and hydrogen tanks. These tanks are multiblock structures consisting of a closed space with metal block walls, a fluid tank controller block, and at least one fluid valve. The controller will need to be right clicked after construction to initialize the fluid tank. Valves can cycle mode between input, output, and closed by right clicking them with a wrench. Note that valves are not dependent on a type of fluid until they are part of an active tank.\
+**Word of warning, a loaded oxygen or hydrogen tank that is punctured will explode!**
 
 ## Stirling Engine
-Produces energy from regular furnace fuels.
+Produces energy from regular furnace fuels. Intended to be the starting energy source in survival mode.
 
 ## Electric Furnace
+A furnace powered by external energy that can take any vanilla furnace, blast furnace, or smoker recipe. It is also required to smelt bauxite into aluminum and ilmenite into titanium.
+
+## Fluid Pump
+Actively pumps mass units of fluid from the input side and pushes them to any available space on the output side. Useful for moving fluid between tanks quickly. Also functions as an unlimited water source when submerged in a large body of water like the ocean.
+
+## Extractor
+A furnace-like machine for extracting fluids or the processing of resources that benefits from this process. Primarily used to extract water from ice and send it to connected pipes and tanks. Also allows for a more efficient rubber resin to rubber recipe.
+
+## Electrolyzer
+Takes water and produces oxygen and hydrogen. Note that any type of pipe can connect to any side and there is no GUI.
+
+## Vacuum Furnace
+A faster electric furnace that is significantly more energy efficient in a vacuum than at sea level air pressure. It is required to smelt substrate from quartz.
+
+## Metal Fabricator
+A more advanced CNC mill type of machine for crafting certain metal parts. Part drawings found as loot from structures will unlock more recipes when placed in the top left slot. In order to work, an end mill needs to be placed in the top right slot and will have a limited durability.
