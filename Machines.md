@@ -7,6 +7,7 @@ Machine blocks have sides that function as either energy outputs, inputs, or pas
 Currently, there are three fluid resources relating to the machines. They are water, oxygen, and hydrogen. Each fluid resource has a unique pipe block that uses a block entity to transfer mass units of fluid.\
 Water is collected by submerging and powering a pump block in a sufficiently large body of water (usually the ocean) or by putting ice into an extractor connected to water pipes. Water is stored in simple tanks that look like a glass column and transfers down to connected tanks and pipes.\
 Oxygen and hydrogen can both be produced by connecting an electrolyzer to a supply of water and oxygen and hydrogen tanks. These tanks are multiblock structures consisting of a closed space with metal block walls, a fluid tank controller block, and at least one fluid valve. The controller will need to be right clicked after construction to initialize the fluid tank. Valves can cycle mode between input, output, and closed by right clicking them with a wrench. Note that valves are not dependent on a type of fluid until they are part of an active tank.\
+Balloons for airships are similar to regular fluid tanks, except they are made of reinforced fabric and have one balloon controller that functions as a single valve.\
 **WARNING: A loaded oxygen or hydrogen tank that is punctured will explode!**
 ***
 
