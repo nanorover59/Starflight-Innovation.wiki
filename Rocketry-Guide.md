@@ -11,6 +11,7 @@ When building a rocket, make sure it has enough delta-V to perform all of the ma
 **If you run out of fuel while in orbit, an uncontrolled landing and rapid unscheduled disassembly will occur.**
 
 ### Attitude Control
-If you are manually piloting a rocket and it is slow to respond, There are blocks you can add to increase the controllable torque.\
-Reaction wheels are cylindrical weights that can be spun at high speeds to add angular momentum to the rest of the structure. The reaction wheel blocks in this mod will simply apply a torque about their central axis. Adding more to a rocket will produce a larger total torque.\
-RCS thrusters are very small rocket engines fired at some distance and angle from the rocket's center of mass to apply a force and resulting torque. Note that they will use fuel and can affect the linear velocity.
+If you are manually piloting a rocket and it is slow to respond, There are blocks you can add to increase the controllable torque...
+* Reaction wheels are cylindrical weights that are spun at high speeds to add angular momentum to the rest of the structure. The reaction wheel blocks in this mod will simply apply a torque about their central axis. Adding more to a rocket will produce a larger total torque.
+* RCS thrusters are very small rocket engines fired at some distance and angle from the rocket's center of mass to apply a force and resulting torque. Note that they will use fuel and can affect the linear velocity.
+* Gimbal rocket engines are mounted on a base that can rotate side-to-side, vectoring the thrust for a controllable torque on the rest of the structure.
