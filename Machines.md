@@ -22,9 +22,6 @@ A furnace powered by external energy that can take any vanilla furnace, blast fu
 ## Fluid Pump
 Actively pumps mass units of fluid from the input side and pushes them to any available space on the output side. Useful for moving fluid between tanks quickly. Also functions as an unlimited water source when submerged in a large body of water like the ocean.
 
-## Extractor
-A furnace-like machine for extracting fluids or the processing of resources that benefits from this process. Primarily used to extract water from ice and send it to connected pipes and tanks. Also allows for a more efficient rubber resin to rubber recipe.
-
 ## Electrolyzer
 Takes water and produces oxygen and hydrogen. Note that any type of pipe can connect to any side and there is no GUI.
 
@@ -33,6 +30,12 @@ A faster electric furnace that is significantly more energy efficient in a vacuu
 
 ## Metal Fabricator
 A more advanced CNC mill type of machine for crafting certain metal parts. Part drawings found as loot from structures will unlock more recipes when placed in the top left slot. In order to work, an end mill needs to be placed in the top right slot and will have a limited durability.
+
+## Extractor
+A furnace-like machine for extracting fluids or the processing of resources that benefits from this process. Primarily used to extract water from ice and send it to connected pipes and tanks. Other recipes include...
+* A more efficient rubber recipe.
+* Aerogel from aeroplankton.
+* Mineral resources and a small amount of oxygen from regolith.
 
 ## Atmosphere Generator
 Used to fill sealed bases with breathable air. Requires an oxygen supply to flood fill the closed space when activated with redstone, and a small amount of electric power to maintain the atmosphere.
@@ -45,6 +48,9 @@ Stores energy inside battery cell items in its inventory. Goes well with solar p
 
 ## Light Column
 Just a light source that uses a small amount of power. Acts as an axial pass through to supply a connected line of light columns.
+
+## Lunar Lamp
+Another light source. Acts as a pass through in any direction.
 
 ## Breaker Switch
 Not really a machine that produces or consumes power. It is an axial pass through that can be turned on and off with redstone.
