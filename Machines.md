@@ -17,7 +17,7 @@ Balloons for airships are similar to regular fluid tanks, except they are made o
 Produces energy from regular furnace fuels. Intended to be the starting energy source in survival mode.
 
 ## Electric Furnace
-A furnace powered by external energy that can take any vanilla furnace, blast furnace, or smoker recipe. It is also required to smelt bauxite into aluminum and ilmenite into titanium.
+A furnace powered by external energy that can take any vanilla furnace, blast furnace, or smoker recipe. It is also required to smelt bauxite into aluminum, ilmenite into titanium, and quartz into substrate.
 
 ## Fluid Pump
 Actively pumps mass units of fluid from the input side and pushes them to any available space on the output side. Useful for moving fluid between tanks quickly. Also functions as an unlimited water source when submerged in a large body of water like the ocean.
@@ -26,7 +26,7 @@ Actively pumps mass units of fluid from the input side and pushes them to any av
 Takes water and produces oxygen and hydrogen. Note that any type of pipe can connect to any side and there is no GUI.
 
 ## Vacuum Furnace
-A faster electric furnace that is significantly more energy efficient in a vacuum than at sea level air pressure. It is required to smelt substrate from quartz.
+A faster electric furnace that is significantly more energy efficient in a vacuum than at sea level air pressure.
 
 ## Metal Fabricator
 A more advanced CNC mill type of machine for crafting certain metal parts. Part drawings found as loot from structures will unlock more recipes when placed in the top left slot. In order to work, an end mill needs to be placed in the top right slot and will have a limited durability.
