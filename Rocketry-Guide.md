@@ -1,9 +1,12 @@
 # Construction
 The basic parts of a rocket are a single rocket controller, oxygen and hydrogen tanks for propellant, and rocket engines for propulsion.\
 The storage densities of oxygen and hydrogen tanks were chosen so that equal volumes are needed for complete combustion of both. Build the propellant tanks as hollow structures of metal blocks like structural aluminum, with a single fluid tank controller and at least one valve each. Right click the fluid tank controllers to initialize them, and connect the valves to an electrolyzer with pipes to start loading oxygen and hydrogen.\
-In order to leave the ground, the rocket will need more force in thrust from its engines than there is force from its weight. Weight depends on the total mass of the rocket including construction blocks and fuel, and also a planet's surface gravity. The lack of gravity in orbit means that any non-zero amount of thrust is valid, until you attempt to land. Rocket engines are characterized by their thrust _and fuel efficiency_. Efficiency is measured as seconds of specific impulse (ISP). This is formally defined as the number of seconds a rocket engine can theoretically accelerate its own mass at one G (Earth's surface gravity). A rocket engine will always have a higher efficiency in a vacuum than at sea level pressure, with some being optimized for very high vacuum efficiency. For reasons of gameplay simplicity, all blocks are assumed to have a mass density of 50kg/m^3 and rocket engine efficiency is much higher than real world examples of hydrogen-oxygen rocket engines. There is no rocket staging unless you count leaving behind dry mass after reaching orbit or the surface of a planet.
+In order to leave the ground, the rocket will need more force in thrust from its engines than there is force from its weight. Weight depends on the total mass of the rocket including construction blocks and fuel, and also a planet's surface gravity. The lack of gravity in orbit means that any non-zero amount of thrust is valid, until you attempt to land.
 
-### Delta-V Requirements
+### Rocket Engines
+Rocket engines are characterized by their thrust _and fuel efficiency_. Efficiency is measured as seconds of specific impulse (ISP). This is formally defined as the number of seconds a rocket engine can theoretically accelerate its own mass at one G (Earth's surface gravity). A rocket engine will always have a higher efficiency in a vacuum than at sea level pressure, with some being optimized for very high vacuum efficiency. For reasons of gameplay simplicity, all blocks are assumed to have a mass density of 50kg/m^3 and rocket engine efficiency is much higher than real world examples of hydrogen-oxygen rocket engines. There is no rocket staging unless you count leaving behind dry mass after reaching orbit or the surface of a planet.
+
+### Delta-V
 Delta-V is defined as the impulse per unit of mass a spacecraft needs to perform a maneuver. It is measured in units of speed (m/s).\
 The total delta-V of a rocket is the theoretical final speed if it used all of its fuel to move in a straight line. Reaching orbit, transferring to another planet, and landing all require some amount of velocity change. This makes delta-V a more sensible measure of how "far away" a location in space is in terms of fuel use and engine efficiency.\
 The deeper you descend into a gravity well and slow down, or the higher you climb out of a gravity well and speed up, the more delta-V is required. For example, this makes Mercury the most fuel costly planet to travel to, despite being the most frequent nearest planet to Earth.\
@@ -15,3 +18,25 @@ If you are manually piloting a rocket and it is slow to respond, There are block
 * Reaction wheels are cylindrical weights spun at high speeds to change the angular momentum of a larger structure. The reaction wheel blocks in this mod will simply apply a torque about their central axis. Adding more to a rocket will produce more torque.
 * RCS thrusters are very small rocket engines fired at some distance and angle from the rocket's center of mass to apply a force and resulting torque. Note that they will use fuel and can affect linear velocity.
 * Gimbal rocket engines are mounted on a base that can rotate side-to-side, vectoring the thrust for a controllable torque on the rest of the structure.
+
+# Build and Launch
+Once a rocket is constructed and fueled, you can right click the rocket controller to open its GUI. Press "Build" in the upper left corner to perform a flood-fill scan that will detect all blocks that are part of the structure. It needs to be separated from any adjacent terrain by landing legs or another block the flood-fill is not allowed to continue through. Once successfully built, you will see important technical readouts including the mass, propellant levels, thrust, and delta-V. If the delta-V to orbit is red, there is not enough fuel to reach orbit. If the delta-V to surface is red, there is not enough fuel to land safely. To take flight, press "Launch".
+
+# Flight Controls
+* Throttle Up: **L SHIFT**
+* Throttle Down: **L CTRL**
+* Max Throttle: **Z**
+* Zero Throttle: **X**
+* Pitch Forward: **W**
+* Pitch Backward: **S**
+* Yaw Left: **A**
+* Yaw Right: **D**
+* Roll Counter-Clockwise: **Q**
+* Roll Clockwise: **E**
+* RCS Translate Forward: **I**
+* RCS Translate Backward: **K**
+* RCS Translate Left: **J**
+* RCS Translate Right: **L**
+* RCS Translate Up: **U**
+* RCS Translate Down: **O**
+* Zero Gravity Stop: **HOLD SPACE BAR**
