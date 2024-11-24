@@ -3,6 +3,9 @@ The basic parts of a rocket are a single rocket controller, oxygen and hydrogen 
 The storage densities of oxygen and hydrogen tanks were chosen so that equal volumes are needed for complete combustion of both. Build the propellant tanks as hollow structures of metal blocks like structural aluminum, with a single fluid tank controller and at least one valve each. Right click the fluid tank controllers to initialize them, and connect the valves to an electrolyzer with pipes to start loading oxygen and hydrogen.\
 In order to leave the ground, the rocket will need more force in thrust from its engines than there is force from its weight. Weight depends on the total mass of the rocket including construction blocks and fuel, and also a planet's surface gravity. The lack of gravity in orbit means that any non-zero amount of thrust is valid, until you attempt to land.
 
+<p align="center"><img src="https://github.com/user-attachments/assets/9f97f490-ed01-41a7-be8a-f278fa5db714" width="320"><img src="https://github.com/user-attachments/assets/72950e01-8ce9-49fc-b8b1-86fba64afa67" width="320">
+<p align="center"><i>Cross section views of a basic rocket. Any connected pipes should be removed before launch.</i>
+
 ### Rocket Engines
 Rocket engines are characterized by their thrust _and fuel efficiency_. Efficiency is measured as seconds of specific impulse (ISP). This is formally defined as the number of seconds a rocket engine can theoretically accelerate its own mass at one G (Earth's surface gravity). A rocket engine will always have a higher efficiency in a vacuum than at sea level pressure, with some being optimized for very high vacuum efficiency. For reasons of gameplay simplicity, all blocks are assumed to have a mass density of 50kg/m^3 and rocket engine efficiency is much higher than real world examples of hydrogen-oxygen rocket engines. There is no rocket staging unless you count leaving behind dry mass after reaching orbit or the surface of a planet.
 
@@ -22,7 +25,11 @@ If you are manually piloting a rocket and it is slow to respond, There are block
 # Build and Launch
 Once a rocket is constructed and fueled, you can right click the rocket controller to open its GUI. Press "Build" in the upper left corner to perform a flood-fill scan that will detect all blocks that are part of the structure. It needs to be separated from any adjacent terrain by landing legs or another block the flood-fill is not allowed to continue through. Once successfully built, you will see important technical readouts including the mass, propellant levels, thrust, and delta-V. If the delta-V to orbit is red, there is not enough fuel to reach orbit. If the delta-V to surface is red, there is not enough fuel to land safely. To take flight, press "Launch".
 
+<img src="https://imgur.com/a/tfvXEHU](https://imgur.com/a/tfvXEHU" width="512">
+
 # Flight Controls
+The keyboard control scheme is mostly inspired by the game Kerbal Space Program.
+<br />Note: Keyboard input is currently hard coded to avoid interference from vanilla key binds. Configuration is not yet implemented.
 * Throttle Up: **L SHIFT**
 * Throttle Down: **L CTRL**
 * Max Throttle: **Z**
