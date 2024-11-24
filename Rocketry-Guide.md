@@ -25,7 +25,7 @@ If you are manually piloting a rocket and it is slow to respond, There are block
 # Build and Launch
 Once a rocket is constructed and fueled, you can right click the rocket controller to open its GUI. Press "Build" in the upper left corner to perform a flood-fill scan that will detect all blocks that are part of the structure. It needs to be separated from any adjacent terrain by landing legs or another block the flood-fill is not allowed to continue through. Once successfully built, you will see important technical readouts including the mass, propellant levels, thrust, and delta-V. If the delta-V to orbit is red, there is not enough fuel to reach orbit. If the delta-V to surface is red, there is not enough fuel to land safely. To take flight, press "Launch".
 
-<img src="https://imgur.com/a/tfvXEHU](https://imgur.com/a/tfvXEHU" width="512">
+<p align="center"><img src="https://github.com/user-attachments/assets/0656310b-e1d9-463a-bda8-8a2160c50e1e" width="640">
 
 # Flight Controls
 The keyboard control scheme is mostly inspired by the game Kerbal Space Program.
